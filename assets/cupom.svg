@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1644" width="480" height="1644" role="img" aria-labelledby="tt dd">
+<title id="tt">Cupom do pedro@breke saindo de uma impressora térmica</title>
+<desc id="dd">Desenvolvedor de sistemas em Monte Alto, SP. Itens: DELPHI 10 SEATTLE + FIREBIRD 5; C# .NET 10 + POSTGRES; REACT + TYPESCRIPT; RUST + TAURI; PYTHON; POWERSHELL + INNO SETUP; SEGURANÇA OFENSIVA. Chave de acesso 35261100000068700135550010000023051000733763.</desc>
+<!-- Achou o fonte do cupom. Pode conferir o digito verificador: modulo 11, pesos de 2 a 9. Obrigado pela visita. -->
+<defs>
+<linearGradient id="corpo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2356"/><stop offset=".55" stop-color="#0D1230"/></linearGradient>
+<linearGradient id="bobina" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DEDDD4"/><stop offset=".06" stop-color="#F3F2EC"/><stop offset=".94" stop-color="#F3F2EC"/><stop offset="1" stop-color="#DEDDD4"/></linearGradient>
+<linearGradient id="boca" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05081A" stop-opacity=".55"/><stop offset="1" stop-color="#05081A" stop-opacity="0"/></linearGradient>
+<filter id="sombra" x="-10%" y="-2%" width="120%" height="106%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#05081A" flood-opacity=".3"/></filter>
+<filter id="borrao" x="-40%" y="-40%" width="180%" height="180%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="9"/></filter>
+<clipPath id="saida"><rect x="0" y="73" width="480" height="1644"/></clipPath>
+<clipPath id="folha"><path d="M40 70H440V1615L436 1621L432 1615L428 1621L424 1615L420 1621L416 1615L412 1621L408 1615L404 1621L400 1615L396 1621L392 1615L388 1621L384 1615L380 1621L376 1615L372 1621L368 1615L364 1621L360 1615L356 1621L352 1615L348 1621L344 1615L340 1621L336 1615L332 1621L328 1615L324 1621L320 1615L316 1621L312 1615L308 1621L304 1615L300 1621L296 1615L292 1621L288 1615L284 1621L280 1615L276 1621L272 1615L268 1621L264 1615L260 1621L256 1615L252 1621L248 1615L244 1621L240 1615L236 1621L232 1615L228 1621L224 1615L220 1621L216 1615L212 1621L208 1615L204 1621L200 1615L196 1621L192 1615L188 1621L184 1615L180 1621L176 1615L172 1621L168 1615L164 1621L160 1615L156 1621L152 1615L148 1621L144 1615L140 1621L136 1615L132 1621L128 1615L124 1621L120 1615L116 1621L112 1615L108 1621L104 1615L100 1621L96 1615L92 1621L88 1615L84 1621L80 1615L76 1621L72 1615L68 1621L64 1615L60 1621L56 1615L52 1621L48 1615L44 1621L40 1615Z"/></clipPath>
+</defs>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono","Courier New",monospace}
+.t{font-size:12.5px;fill:#1F2233}
+.b{font-weight:700}
+.p{fill:#62667F;opacity:.6}
+.s{font-size:11px;fill:#62667F}
+.m{font-size:8.5px;fill:#62667F}
+.titulo{font-size:30px;font-weight:700;fill:#1F2233}
+.tinta{fill:#1F2233}
+.pt{stroke:#1F2233;stroke-linecap:round;fill:none}
+.pt0{stroke:#62667F;stroke-linecap:round;fill:none;opacity:.5}
+.corte{stroke:#1F2233;stroke-width:1;stroke-dasharray:5 3;opacity:.65}
+.placa-aviso{fill:none;stroke:#1F2233;stroke-width:1.2;stroke-dasharray:2 3}
+.chavinha{fill:none;stroke:#1F2233;stroke-width:1.6;stroke-linecap:round}
+.mancha{stroke:#7A4A1E;fill:#7A4A1E;opacity:.17;mix-blend-mode:multiply}
+.marca{font-size:22px;font-weight:700;fill:#E9ECFF}
+.placa{font-size:9.5px;fill:#8B93C9}
+.estado{font-size:10px;font-weight:700;fill:#FFB547}
+.carimbo{stroke:#2F6BE0;fill:#2F6BE0;opacity:.82;mix-blend-mode:multiply;animation:bate .28s cubic-bezier(.2,1.4,.4,1) 8.45s both}
+.carimbo text{stroke:none}
+.c1{font-size:17px;font-weight:700}
+.c2{font-size:8px;font-weight:700}
+.papel{animation:imprime 7.4s steps(103,end) 0.7s both}
+.laser{fill:#E5352B;opacity:0;animation:acende .2s linear 9.00s forwards,varre 2.4s ease-in-out 9.00s infinite alternate}
+.led-a{animation:pisca .32s steps(1) infinite,some .01s linear 8.10s forwards}
+.led-b{opacity:0;animation:surge .01s linear 8.10s forwards,respira 2.6s ease-in-out 8.10s infinite}
+.txt-a{animation:some .01s linear 8.10s forwards}
+.txt-b{opacity:0;animation:surge .01s linear 8.10s forwards}
+@keyframes imprime{from{transform:translateY(-1555px)}to{transform:translateY(0)}}
+@keyframes bate{from{opacity:0;transform:scale(2.4)}to{opacity:.82;transform:scale(1)}}
+@keyframes varre{from{transform:translateX(0)}to{transform:translateX(360px)}}
+@keyframes acende{to{opacity:.75}}
+@keyframes pisca{0%{opacity:1}50%{opacity:.25}}
+@keyframes some{to{opacity:0;visibility:hidden}}
+@keyframes surge{to{opacity:1}}
+@keyframes respira{0%,100%{opacity:1}50%{opacity:.55}}
+@media (prefers-reduced-motion:reduce){.papel,.carimbo,.laser,.led-a,.led-b,.txt-a,.txt-b{animation:none}.led-a,.txt-a,.laser{opacity:0}.led-b,.txt-b{opacity:1}}
+</style>
+<rect width="480" height="86" rx="16" fill="url(#corpo)"/>
+<rect x=".5" y=".5" width="479" height="85" rx="15.5" fill="none" stroke="#2A3373"/>
+<text x="26" y="38" class="marca" textLength="165" lengthAdjust="spacingAndGlyphs">pedro<tspan fill="#FFB547">@</tspan>breke</text>
+<text x="26" y="55" class="placa" textLength="252" lengthAdjust="spacingAndGlyphs">TÉRMICA 80 MM · MOD. PB-2020 · MONTE ALTO/SP</text>
+<circle class="led-a" cx="450" cy="31" r="4.5" fill="#FFB547"/>
+<circle class="led-b" cx="450" cy="31" r="4.5" fill="#FFB547"/>
+<text class="estado txt-a" x="438" y="34.5" text-anchor="end" textLength="78" lengthAdjust="spacingAndGlyphs">IMPRIMINDO</text>
+<text class="estado txt-b" x="438" y="34.5" text-anchor="end" textLength="47" lengthAdjust="spacingAndGlyphs">PRONTO</text>
+<rect x="28" y="66" width="424" height="11" rx="5.5" fill="#05081A"/>
+<g clip-path="url(#saida)"><g class="papel">
+<path d="M40 70H440V1615L436 1621L432 1615L428 1621L424 1615L420 1621L416 1615L412 1621L408 1615L404 1621L400 1615L396 1621L392 1615L388 1621L384 1615L380 1621L376 1615L372 1621L368 1615L364 1621L360 1615L356 1621L352 1615L348 1621L344 1615L340 1621L336 1615L332 1621L328 1615L324 1621L320 1615L316 1621L312 1615L308 1621L304 1615L300 1621L296 1615L292 1621L288 1615L284 1621L280 1615L276 1621L272 1615L268 1621L264 1615L260 1621L256 1615L252 1621L248 1615L244 1621L240 1615L236 1621L232 1615L228 1621L224 1615L220 1621L216 1615L212 1621L208 1615L204 1621L200 1615L196 1621L192 1615L188 1621L184 1615L180 1621L176 1615L172 1621L168 1615L164 1621L160 1615L156 1621L152 1615L148 1621L144 1615L140 1621L136 1615L132 1621L128 1615L124 1621L120 1615L116 1621L112 1615L108 1621L104 1615L100 1621L96 1615L92 1621L88 1615L84 1621L80 1615L76 1621L72 1615L68 1621L64 1615L60 1621L56 1615L52 1621L48 1615L44 1621L40 1615Z" fill="url(#bobina)" filter="url(#sombra)"/>
+<g clip-path="url(#folha)"><g class="mancha" transform="translate(406 1169)" filter="url(#borrao)"><circle r="31" fill="none" stroke-width="5.5"/><circle r="26.5" fill="none" stroke-width="1.2" opacity=".6"/><circle r="28" stroke="none" opacity=".16"/><circle cx="-44" cy="27" r="2.6" stroke="none"/><circle cx="-50" cy="20" r="1.2" stroke="none"/></g></g>
+<text x="240" y="132.0" class="titulo" text-anchor="middle" textLength="242.0" lengthAdjust="spacingAndGlyphs">PEDRO@BREKE</text>
+<text x="240" y="156.0" class="t b" text-anchor="middle" textLength="187.5" lengthAdjust="spacingAndGlyphs">DESENVOLVEDOR DE SISTEMAS</text>
+<text x="240" y="173.0" class="t" text-anchor="middle" textLength="180.0" lengthAdjust="spacingAndGlyphs">MONTE ALTO - SP · BRASIL</text>
+<text x="240" y="190.0" class="t" text-anchor="middle" textLength="172.5" lengthAdjust="spacingAndGlyphs">github.com/pedrinbrekin</text>
+<line x1="60" x2="420" y1="203.0" y2="203.0" class="corte"/>
+<text x="240" y="223.0" class="t b" text-anchor="middle" textLength="262.5" lengthAdjust="spacingAndGlyphs">DOCUMENTO AUXILIAR DO DESENVOLVEDOR</text>
+<text x="240" y="240.0" class="t" text-anchor="middle" textLength="225.0" lengthAdjust="spacingAndGlyphs">*** NÃO É DOCUMENTO FISCAL ***</text>
+<line x1="60" x2="420" y1="253.0" y2="253.0" class="corte"/>
+<text x="60" y="273.0" class="t" text-anchor="start" textLength="225.0" lengthAdjust="spacingAndGlyphs">CUPOM Nº 000002305 · SÉRIE 001</text>
+<text x="420" y="273.0" class="t" text-anchor="end" textLength="60.0" lengthAdjust="spacingAndGlyphs">CAIXA 01</text>
+<text x="60" y="290.0" class="t" text-anchor="start" textLength="180.0" lengthAdjust="spacingAndGlyphs">EMISSÃO 14/11/2026 17:16</text>
+<text x="420" y="290.0" class="t" text-anchor="end" textLength="120.0" lengthAdjust="spacingAndGlyphs">VIA DO VISITANTE</text>
+<text x="60" y="307.0" class="t" text-anchor="start" textLength="150.0" lengthAdjust="spacingAndGlyphs">GITHUB DO CONSUMIDOR</text>
+<text x="420" y="307.0" class="t" text-anchor="end" textLength="97.5" lengthAdjust="spacingAndGlyphs">NÃO INFORMADO</text>
+<line x1="60" x2="420" y1="320.0" y2="320.0" class="corte"/>
+<text x="60" y="340.0" class="t b" text-anchor="start" textLength="97.5" lengthAdjust="spacingAndGlyphs">#   DESCRIÇÃO</text>
+<text x="420" y="340.0" class="t b" text-anchor="end" textLength="37.5" lengthAdjust="spacingAndGlyphs">CAFÉS</text>
+<line x1="60" x2="420" y1="353.0" y2="353.0" class="corte"/>
+<text x="60" y="373.0" class="t" text-anchor="start" textLength="255.0" lengthAdjust="spacingAndGlyphs">001 DELPHI 10 SEATTLE + FIREBIRD 5</text>
+<text x="420" y="373.0" class="t" text-anchor="end" textLength="37.5" lengthAdjust="spacingAndGlyphs">12,00</text>
+<text x="90.0" y="390.0" class="s" text-anchor="start" textLength="191.4" lengthAdjust="spacingAndGlyphs">ERP desktop que roda na nuvem</text>
+<text x="60" y="409.0" class="t" text-anchor="start" textLength="187.5" lengthAdjust="spacingAndGlyphs">002 C# .NET 10 + POSTGRES</text>
+<text x="420" y="409.0" class="t" text-anchor="end" textLength="30.0" lengthAdjust="spacingAndGlyphs">9,50</text>
+<text x="90.0" y="426.0" class="s" text-anchor="start" textLength="270.6" lengthAdjust="spacingAndGlyphs">fiscal NF-e/NFC-e, APIs e HUB de licenças</text>
+<text x="60" y="445.0" class="t" text-anchor="start" textLength="165.0" lengthAdjust="spacingAndGlyphs">003 REACT + TYPESCRIPT</text>
+<text x="420" y="445.0" class="t" text-anchor="end" textLength="30.0" lengthAdjust="spacingAndGlyphs">6,00</text>
+<text x="90.0" y="462.0" class="s" text-anchor="start" textLength="250.8" lengthAdjust="spacingAndGlyphs">front web e desktop (Electron e Tauri)</text>
+<text x="60" y="481.0" class="t" text-anchor="start" textLength="120.0" lengthAdjust="spacingAndGlyphs">004 RUST + TAURI</text>
+<text x="420" y="481.0" class="t" text-anchor="end" textLength="30.0" lengthAdjust="spacingAndGlyphs">7,25</text>
+<text x="90.0" y="498.0" class="s" text-anchor="start" textLength="211.2" lengthAdjust="spacingAndGlyphs">slicer próprio pra impressora 3D</text>
+<text x="60" y="517.0" class="t" text-anchor="start" textLength="75.0" lengthAdjust="spacingAndGlyphs">005 PYTHON</text>
+<text x="420" y="517.0" class="t" text-anchor="end" textLength="30.0" lengthAdjust="spacingAndGlyphs">4,00</text>
+<text x="90.0" y="534.0" class="s" text-anchor="start" textLength="191.4" lengthAdjust="spacingAndGlyphs">automação, bots e ferramentas</text>
+<text x="60" y="553.0" class="t" text-anchor="start" textLength="202.5" lengthAdjust="spacingAndGlyphs">006 POWERSHELL + INNO SETUP</text>
+<text x="420" y="553.0" class="t" text-anchor="end" textLength="30.0" lengthAdjust="spacingAndGlyphs">3,25</text>
+<text x="90.0" y="570.0" class="s" text-anchor="start" textLength="191.4" lengthAdjust="spacingAndGlyphs">deploy, túneis e instaladores</text>
+<text x="60" y="589.0" class="t" text-anchor="start" textLength="165.0" lengthAdjust="spacingAndGlyphs">007 SEGURANÇA OFENSIVA</text>
+<text x="420" y="589.0" class="t" text-anchor="end" textLength="30.0" lengthAdjust="spacingAndGlyphs">5,00</text>
+<text x="90.0" y="606.0" class="s" text-anchor="start" textLength="283.8" lengthAdjust="spacingAndGlyphs">pentest e revisão de código, em laboratório</text>
+<line x1="60" x2="420" y1="619.0" y2="619.0" class="corte"/>
+<text x="60" y="639.0" class="t" text-anchor="start" textLength="142.5" lengthAdjust="spacingAndGlyphs">QTD. TOTAL DE ITENS</text>
+<text x="420" y="639.0" class="t" text-anchor="end" textLength="7.5" lengthAdjust="spacingAndGlyphs">7</text>
+<text x="60" y="656.0" class="t" text-anchor="start" textLength="210.0" lengthAdjust="spacingAndGlyphs">DESCONTO FIDELIDADE (6 ANOS)</text>
+<text x="420" y="656.0" class="t" text-anchor="end" textLength="37.5" lengthAdjust="spacingAndGlyphs">-6,00</text>
+<text x="60" y="673.0" class="t b" text-anchor="start" textLength="105.0" lengthAdjust="spacingAndGlyphs">TOTAL EM CAFÉS</text>
+<text x="420" y="673.0" class="t b" text-anchor="end" textLength="37.5" lengthAdjust="spacingAndGlyphs">41,00</text>
+<text x="60" y="690.0" class="t" text-anchor="start" textLength="135.0" lengthAdjust="spacingAndGlyphs">FORMA DE PAGAMENTO</text>
+<text x="420" y="690.0" class="t" text-anchor="end" textLength="90.0" lengthAdjust="spacingAndGlyphs">PULL REQUEST</text>
+<text x="60" y="707.0" class="t" text-anchor="start" textLength="37.5" lengthAdjust="spacingAndGlyphs">TROCO</text>
+<text x="420" y="707.0" class="t" text-anchor="end" textLength="52.5" lengthAdjust="spacingAndGlyphs">0 BUGS*</text>
+<text x="420" y="724.0" class="s" text-anchor="end" textLength="92.4" lengthAdjust="spacingAndGlyphs">* assim espero</text>
+<line x1="60" x2="420" y1="735.0" y2="735.0" class="corte"/>
+<text x="60" y="755.0" class="t b" text-anchor="start" textLength="135.0" lengthAdjust="spacingAndGlyphs">MOVIMENTO DO CAIXA</text>
+<text x="420" y="755.0" class="t b" text-anchor="end" textLength="120.0" lengthAdjust="spacingAndGlyphs">ÚLTIMOS 12 MESES</text>
+<text x="60" y="772.0" class="t" textLength="360" lengthAdjust="spacingAndGlyphs">CONTRIBUIÇÕES <tspan class="p">...........................</tspan> <tspan class="b">10.416</tspan></text>
+<text x="60" y="789.0" class="t" textLength="360" lengthAdjust="spacingAndGlyphs">DIAS COM MOVIMENTO <tspan class="p">.........................</tspan> <tspan class="b">139</tspan></text>
+<text x="60" y="806.0" class="t" textLength="360" lengthAdjust="spacingAndGlyphs">MELHOR DIA (05/11) <tspan class="p">.........................</tspan> <tspan class="b">454</tspan></text>
+<text x="60" y="823.0" class="t" textLength="360" lengthAdjust="spacingAndGlyphs">SEQUÊNCIA ATUAL <tspan class="p">.........................</tspan> <tspan class="b">6 DIAS</tspan></text>
+<text x="60" y="840.0" class="t" textLength="360" lengthAdjust="spacingAndGlyphs">MAIOR SEQUÊNCIA <tspan class="p">........................</tspan> <tspan class="b">13 DIAS</tspan></text>
+<text x="60" y="857.0" class="t" textLength="360" lengthAdjust="spacingAndGlyphs">DIA MAIS FORTE <tspan class="p">...........................</tspan> <tspan class="b">SEXTA</tspan></text>
+<text x="60" y="874.0" class="t" textLength="360" lengthAdjust="spacingAndGlyphs">REPOSITÓRIOS <tspan class="p">...................</tspan> <tspan class="b">32 (3 PÚBLICOS)</tspan></text>
+<text x="60" y="897.0" class="t b" text-anchor="start" textLength="127.5" lengthAdjust="spacingAndGlyphs">FITA DE AUDITORIA</text>
+<text x="420" y="897.0" class="t b" text-anchor="end" textLength="75.0" lengthAdjust="spacingAndGlyphs">53 SEMANAS</text>
+<path class="pt0" stroke-width="1.10" d="M63.4 911.4h0M63.4 918.2h0M63.4 925.0h0M63.4 931.8h0M63.4 938.6h0M63.4 945.4h0M63.4 952.2h0M70.2 911.4h0M70.2 918.2h0M70.2 925.0h0M70.2 931.8h0M77.0 911.4h0M77.0 918.2h0M77.0 925.0h0M77.0 931.8h0M77.0 938.6h0M77.0 945.4h0M77.0 952.2h0M83.8 918.2h0M83.8 925.0h0M83.8 931.8h0M83.8 938.6h0M83.8 945.4h0M83.8 952.2h0M90.6 911.4h0M90.6 918.2h0M90.6 925.0h0M90.6 931.8h0M90.6 938.6h0M90.6 945.4h0M90.6 952.2h0M97.4 911.4h0M97.4 918.2h0M97.4 925.0h0M97.4 931.8h0M97.4 938.6h0M97.4 945.4h0M97.4 952.2h0M104.2 911.4h0M104.2 918.2h0M104.2 925.0h0M104.2 931.8h0M104.2 938.6h0M104.2 945.4h0M104.2 952.2h0M110.9 911.4h0M110.9 918.2h0M110.9 925.0h0M110.9 931.8h0M110.9 938.6h0M110.9 945.4h0M110.9 952.2h0M117.7 911.4h0M117.7 918.2h0M117.7 925.0h0M117.7 931.8h0M117.7 938.6h0M117.7 945.4h0M117.7 952.2h0M124.5 911.4h0M124.5 918.2h0M124.5 925.0h0M124.5 931.8h0M124.5 938.6h0M124.5 945.4h0M124.5 952.2h0M131.3 911.4h0M131.3 918.2h0M131.3 925.0h0M131.3 931.8h0M131.3 938.6h0M131.3 945.4h0M131.3 952.2h0M138.1 911.4h0M138.1 918.2h0M138.1 925.0h0M138.1 931.8h0M138.1 938.6h0M138.1 945.4h0M138.1 952.2h0M144.9 911.4h0M144.9 918.2h0M144.9 925.0h0M144.9 931.8h0M144.9 938.6h0M144.9 945.4h0M144.9 952.2h0M151.7 911.4h0M151.7 918.2h0M151.7 925.0h0M151.7 931.8h0M151.7 938.6h0M151.7 945.4h0M151.7 952.2h0M158.5 911.4h0M158.5 918.2h0M158.5 925.0h0M158.5 931.8h0M158.5 938.6h0M158.5 945.4h0M158.5 952.2h0M165.3 911.4h0M165.3 918.2h0M165.3 925.0h0M165.3 931.8h0M165.3 938.6h0M165.3 945.4h0M165.3 952.2h0M172.1 911.4h0M172.1 918.2h0M172.1 925.0h0M172.1 931.8h0M172.1 938.6h0M172.1 945.4h0M172.1 952.2h0M178.9 911.4h0M178.9 918.2h0M178.9 925.0h0M178.9 931.8h0M178.9 938.6h0M178.9 945.4h0M178.9 952.2h0M185.7 911.4h0M185.7 918.2h0M185.7 925.0h0M185.7 931.8h0M185.7 938.6h0M185.7 945.4h0M185.7 952.2h0M192.5 911.4h0M192.5 918.2h0M192.5 925.0h0M192.5 931.8h0M192.5 938.6h0M192.5 945.4h0M192.5 952.2h0M199.2 911.4h0M199.2 918.2h0M199.2 925.0h0M199.2 931.8h0M199.2 938.6h0M199.2 945.4h0M199.2 952.2h0M206.0 911.4h0M206.0 918.2h0M206.0 925.0h0M206.0 931.8h0M206.0 938.6h0M206.0 945.4h0M206.0 952.2h0M212.8 911.4h0M212.8 918.2h0M212.8 925.0h0M212.8 931.8h0M212.8 938.6h0M212.8 945.4h0M212.8 952.2h0M219.6 911.4h0M219.6 918.2h0M219.6 925.0h0M219.6 931.8h0M219.6 938.6h0M219.6 945.4h0M219.6 952.2h0M226.4 911.4h0M226.4 918.2h0M226.4 925.0h0M226.4 931.8h0M226.4 938.6h0M226.4 945.4h0M226.4 952.2h0M233.2 911.4h0M233.2 918.2h0M233.2 925.0h0M233.2 931.8h0M240.0 945.4h0M246.8 911.4h0M246.8 938.6h0M246.8 952.2h0M253.6 931.8h0M253.6 938.6h0M253.6 952.2h0M260.4 938.6h0M267.2 918.2h0M267.2 931.8h0M274.0 911.4h0M274.0 952.2h0M280.8 952.2h0M287.5 925.0h0M287.5 952.2h0M294.3 911.4h0M294.3 931.8h0M294.3 952.2h0M301.1 911.4h0M301.1 918.2h0M301.1 931.8h0M301.1 938.6h0M301.1 952.2h0M307.9 911.4h0M307.9 952.2h0M314.7 911.4h0M321.5 911.4h0M321.5 952.2h0M328.3 911.4h0M328.3 952.2h0M335.1 911.4h0M335.1 952.2h0M341.9 911.4h0M341.9 925.0h0M341.9 931.8h0M341.9 938.6h0M341.9 952.2h0M348.7 911.4h0M348.7 918.2h0M348.7 925.0h0M348.7 952.2h0M355.5 918.2h0M355.5 952.2h0M362.3 911.4h0M362.3 952.2h0M369.1 911.4h0M369.1 952.2h0M375.8 911.4h0M382.6 911.4h0M382.6 952.2h0M389.4 911.4h0M403.0 911.4h0M403.0 952.2h0M409.8 911.4h0M409.8 918.2h0M409.8 952.2h0M416.6 911.4h0"/>
+<path class="pt" stroke-width="2.50" d="M70.2 938.6h0M70.2 945.4h0M70.2 952.2h0M83.8 911.4h0M233.2 945.4h0M233.2 952.2h0M240.0 911.4h0M240.0 938.6h0M240.0 952.2h0M246.8 945.4h0M253.6 911.4h0M253.6 925.0h0M253.6 945.4h0M260.4 911.4h0M260.4 925.0h0M260.4 931.8h0M260.4 952.2h0M267.2 911.4h0M267.2 925.0h0M267.2 952.2h0M287.5 911.4h0M294.3 925.0h0M294.3 938.6h0M294.3 945.4h0M301.1 925.0h0M301.1 945.4h0M314.7 952.2h0M335.1 945.4h0M341.9 945.4h0M348.7 931.8h0M348.7 938.6h0M348.7 945.4h0M355.5 911.4h0M375.8 952.2h0M389.4 918.2h0M416.6 952.2h0"/>
+<path class="pt" stroke-width="3.70" d="M233.2 938.6h0M240.0 931.8h0M246.8 918.2h0M246.8 925.0h0M246.8 931.8h0M253.6 918.2h0M260.4 918.2h0M260.4 945.4h0M267.2 938.6h0M267.2 945.4h0M274.0 918.2h0M274.0 925.0h0M274.0 931.8h0M280.8 911.4h0M280.8 938.6h0M287.5 931.8h0M287.5 938.6h0M294.3 918.2h0M307.9 918.2h0M307.9 925.0h0M307.9 931.8h0M307.9 945.4h0M314.7 918.2h0M314.7 925.0h0M314.7 931.8h0M314.7 938.6h0M321.5 918.2h0M321.5 925.0h0M341.9 918.2h0M355.5 925.0h0M389.4 938.6h0M396.2 911.4h0M396.2 945.4h0M396.2 952.2h0"/>
+<path class="pt" stroke-width="4.90" d="M240.0 918.2h0M240.0 925.0h0M274.0 938.6h0M274.0 945.4h0M280.8 918.2h0M280.8 925.0h0M280.8 931.8h0M280.8 945.4h0M287.5 918.2h0M287.5 945.4h0M307.9 938.6h0M314.7 945.4h0M321.5 938.6h0M321.5 945.4h0M328.3 918.2h0M328.3 925.0h0M335.1 938.6h0M362.3 925.0h0M369.1 918.2h0M375.8 918.2h0M375.8 925.0h0M375.8 931.8h0M375.8 938.6h0M375.8 945.4h0M382.6 938.6h0M389.4 925.0h0M389.4 931.8h0M389.4 945.4h0M389.4 952.2h0M396.2 925.0h0M396.2 931.8h0M396.2 938.6h0M403.0 918.2h0M403.0 925.0h0M416.6 918.2h0"/>
+<path class="pt" stroke-width="6.10" d="M321.5 931.8h0M328.3 931.8h0M328.3 938.6h0M328.3 945.4h0M335.1 918.2h0M335.1 925.0h0M335.1 931.8h0M355.5 931.8h0M355.5 938.6h0M355.5 945.4h0M362.3 918.2h0M362.3 931.8h0M362.3 938.6h0M362.3 945.4h0M369.1 925.0h0M369.1 931.8h0M369.1 938.6h0M369.1 945.4h0M382.6 918.2h0M382.6 925.0h0M382.6 931.8h0M382.6 945.4h0M396.2 918.2h0M403.0 931.8h0M403.0 938.6h0M403.0 945.4h0M409.8 925.0h0M409.8 931.8h0M409.8 938.6h0M409.8 945.4h0M416.6 925.0h0M416.6 931.8h0M416.6 938.6h0M416.6 945.4h0"/>
+<text x="87.2" y="967.5" class="m" text-anchor="start" textLength="15.6" lengthAdjust="spacingAndGlyphs">DEZ</text>
+<text x="114.3" y="967.5" class="m" text-anchor="start" textLength="15.6" lengthAdjust="spacingAndGlyphs">JAN</text>
+<text x="141.5" y="967.5" class="m" text-anchor="start" textLength="15.6" lengthAdjust="spacingAndGlyphs">FEV</text>
+<text x="168.7" y="967.5" class="m" text-anchor="start" textLength="15.6" lengthAdjust="spacingAndGlyphs">MAR</text>
+<text x="202.6" y="967.5" class="m" text-anchor="start" textLength="15.6" lengthAdjust="spacingAndGlyphs">ABR</text>
+<text x="229.8" y="967.5" class="m" text-anchor="start" textLength="15.6" lengthAdjust="spacingAndGlyphs">MAI</text>
+<text x="263.8" y="967.5" class="m" text-anchor="start" textLength="15.6" lengthAdjust="spacingAndGlyphs">JUN</text>
+<text x="290.9" y="967.5" class="m" text-anchor="start" textLength="15.6" lengthAdjust="spacingAndGlyphs">JUL</text>
+<text x="318.1" y="967.5" class="m" text-anchor="start" textLength="15.6" lengthAdjust="spacingAndGlyphs">AGO</text>
+<text x="352.1" y="967.5" class="m" text-anchor="start" textLength="15.6" lengthAdjust="spacingAndGlyphs">SET</text>
+<text x="379.2" y="967.5" class="m" text-anchor="start" textLength="15.6" lengthAdjust="spacingAndGlyphs">OUT</text>
+<line x1="60" x2="420" y1="976.5" y2="976.5" class="corte"/>
+<text x="60" y="996.5" class="t b" text-anchor="start" textLength="202.5" lengthAdjust="spacingAndGlyphs">COMPOSIÇÃO APROX. DO CÓDIGO</text>
+<text x="60" y="1013.5" class="t" text-anchor="start" textLength="75.0" lengthAdjust="spacingAndGlyphs">TYPESCRIPT</text>
+<path class="tinta" d="M157.5 1004.5471698113207h6v9h-6zM165.5 1004.5471698113207h6v9h-6zM173.5 1004.5471698113207h6v9h-6zM181.5 1004.5471698113207h6v9h-6zM189.5 1004.5471698113207h6v9h-6zM197.5 1004.5471698113207h6v9h-6zM205.5 1004.5471698113207h6v9h-6zM213.5 1004.5471698113207h6v9h-6z"/>
+<path class="tinta" opacity=".35" d="M221.5 1011.5471698113207h6v2h-6zM229.5 1011.5471698113207h6v2h-6zM237.5 1011.5471698113207h6v2h-6zM245.5 1011.5471698113207h6v2h-6zM253.5 1011.5471698113207h6v2h-6zM261.5 1011.5471698113207h6v2h-6zM269.5 1011.5471698113207h6v2h-6zM277.5 1011.5471698113207h6v2h-6zM285.5 1011.5471698113207h6v2h-6zM293.5 1011.5471698113207h6v2h-6zM301.5 1011.5471698113207h6v2h-6zM309.5 1011.5471698113207h6v2h-6zM317.5 1011.5471698113207h6v2h-6zM325.5 1011.5471698113207h6v2h-6zM333.5 1011.5471698113207h6v2h-6zM341.5 1011.5471698113207h6v2h-6z"/>
+<text x="420" y="1013.5" class="t b" text-anchor="end" textLength="37.5" lengthAdjust="spacingAndGlyphs">33,6%</text>
+<text x="60" y="1030.5" class="t" text-anchor="start" textLength="45.0" lengthAdjust="spacingAndGlyphs">PASCAL</text>
+<path class="tinta" d="M157.5 1021.5471698113206h6v9h-6zM165.5 1021.5471698113206h6v9h-6zM173.5 1021.5471698113206h6v9h-6zM181.5 1021.5471698113206h6v9h-6zM189.5 1021.5471698113206h6v9h-6zM197.5 1021.5471698113206h6v9h-6z"/>
+<path class="tinta" opacity=".35" d="M205.5 1028.5471698113206h6v2h-6zM213.5 1028.5471698113206h6v2h-6zM221.5 1028.5471698113206h6v2h-6zM229.5 1028.5471698113206h6v2h-6zM237.5 1028.5471698113206h6v2h-6zM245.5 1028.5471698113206h6v2h-6zM253.5 1028.5471698113206h6v2h-6zM261.5 1028.5471698113206h6v2h-6zM269.5 1028.5471698113206h6v2h-6zM277.5 1028.5471698113206h6v2h-6zM285.5 1028.5471698113206h6v2h-6zM293.5 1028.5471698113206h6v2h-6zM301.5 1028.5471698113206h6v2h-6zM309.5 1028.5471698113206h6v2h-6zM317.5 1028.5471698113206h6v2h-6zM325.5 1028.5471698113206h6v2h-6zM333.5 1028.5471698113206h6v2h-6zM341.5 1028.5471698113206h6v2h-6z"/>
+<text x="420" y="1030.5" class="t b" text-anchor="end" textLength="37.5" lengthAdjust="spacingAndGlyphs">26,0%</text>
+<text x="60" y="1047.5" class="t" text-anchor="start" textLength="15.0" lengthAdjust="spacingAndGlyphs">C#</text>
+<path class="tinta" d="M157.5 1038.5471698113206h6v9h-6zM165.5 1038.5471698113206h6v9h-6zM173.5 1038.5471698113206h6v9h-6zM181.5 1038.5471698113206h6v9h-6zM189.5 1038.5471698113206h6v9h-6z"/>
+<path class="tinta" opacity=".35" d="M197.5 1045.5471698113206h6v2h-6zM205.5 1045.5471698113206h6v2h-6zM213.5 1045.5471698113206h6v2h-6zM221.5 1045.5471698113206h6v2h-6zM229.5 1045.5471698113206h6v2h-6zM237.5 1045.5471698113206h6v2h-6zM245.5 1045.5471698113206h6v2h-6zM253.5 1045.5471698113206h6v2h-6zM261.5 1045.5471698113206h6v2h-6zM269.5 1045.5471698113206h6v2h-6zM277.5 1045.5471698113206h6v2h-6zM285.5 1045.5471698113206h6v2h-6zM293.5 1045.5471698113206h6v2h-6zM301.5 1045.5471698113206h6v2h-6zM309.5 1045.5471698113206h6v2h-6zM317.5 1045.5471698113206h6v2h-6zM325.5 1045.5471698113206h6v2h-6zM333.5 1045.5471698113206h6v2h-6zM341.5 1045.5471698113206h6v2h-6z"/>
+<text x="420" y="1047.5" class="t b" text-anchor="end" textLength="37.5" lengthAdjust="spacingAndGlyphs">19,7%</text>
+<text x="60" y="1064.5" class="t" text-anchor="start" textLength="45.0" lengthAdjust="spacingAndGlyphs">PYTHON</text>
+<path class="tinta" d="M157.5 1055.5471698113206h6v9h-6z"/>
+<path class="tinta" opacity=".35" d="M165.5 1062.5471698113206h6v2h-6zM173.5 1062.5471698113206h6v2h-6zM181.5 1062.5471698113206h6v2h-6zM189.5 1062.5471698113206h6v2h-6zM197.5 1062.5471698113206h6v2h-6zM205.5 1062.5471698113206h6v2h-6zM213.5 1062.5471698113206h6v2h-6zM221.5 1062.5471698113206h6v2h-6zM229.5 1062.5471698113206h6v2h-6zM237.5 1062.5471698113206h6v2h-6zM245.5 1062.5471698113206h6v2h-6zM253.5 1062.5471698113206h6v2h-6zM261.5 1062.5471698113206h6v2h-6zM269.5 1062.5471698113206h6v2h-6zM277.5 1062.5471698113206h6v2h-6zM285.5 1062.5471698113206h6v2h-6zM293.5 1062.5471698113206h6v2h-6zM301.5 1062.5471698113206h6v2h-6zM309.5 1062.5471698113206h6v2h-6zM317.5 1062.5471698113206h6v2h-6zM325.5 1062.5471698113206h6v2h-6zM333.5 1062.5471698113206h6v2h-6zM341.5 1062.5471698113206h6v2h-6z"/>
+<text x="420" y="1064.5" class="t b" text-anchor="end" textLength="30.0" lengthAdjust="spacingAndGlyphs">5,6%</text>
+<text x="60" y="1081.5" class="t" text-anchor="start" textLength="75.0" lengthAdjust="spacingAndGlyphs">JAVASCRIPT</text>
+<path class="tinta" d="M157.5 1072.5471698113206h6v9h-6z"/>
+<path class="tinta" opacity=".35" d="M165.5 1079.5471698113206h6v2h-6zM173.5 1079.5471698113206h6v2h-6zM181.5 1079.5471698113206h6v2h-6zM189.5 1079.5471698113206h6v2h-6zM197.5 1079.5471698113206h6v2h-6zM205.5 1079.5471698113206h6v2h-6zM213.5 1079.5471698113206h6v2h-6zM221.5 1079.5471698113206h6v2h-6zM229.5 1079.5471698113206h6v2h-6zM237.5 1079.5471698113206h6v2h-6zM245.5 1079.5471698113206h6v2h-6zM253.5 1079.5471698113206h6v2h-6zM261.5 1079.5471698113206h6v2h-6zM269.5 1079.5471698113206h6v2h-6zM277.5 1079.5471698113206h6v2h-6zM285.5 1079.5471698113206h6v2h-6zM293.5 1079.5471698113206h6v2h-6zM301.5 1079.5471698113206h6v2h-6zM309.5 1079.5471698113206h6v2h-6zM317.5 1079.5471698113206h6v2h-6zM325.5 1079.5471698113206h6v2h-6zM333.5 1079.5471698113206h6v2h-6zM341.5 1079.5471698113206h6v2h-6z"/>
+<text x="420" y="1081.5" class="t b" text-anchor="end" textLength="30.0" lengthAdjust="spacingAndGlyphs">5,0%</text>
+<text x="60" y="1098.5" class="t" text-anchor="start" textLength="45.0" lengthAdjust="spacingAndGlyphs">OUTRAS</text>
+<path class="tinta" d="M157.5 1089.5471698113206h6v9h-6zM165.5 1089.5471698113206h6v9h-6z"/>
+<path class="tinta" opacity=".35" d="M173.5 1096.5471698113206h6v2h-6zM181.5 1096.5471698113206h6v2h-6zM189.5 1096.5471698113206h6v2h-6zM197.5 1096.5471698113206h6v2h-6zM205.5 1096.5471698113206h6v2h-6zM213.5 1096.5471698113206h6v2h-6zM221.5 1096.5471698113206h6v2h-6zM229.5 1096.5471698113206h6v2h-6zM237.5 1096.5471698113206h6v2h-6zM245.5 1096.5471698113206h6v2h-6zM253.5 1096.5471698113206h6v2h-6zM261.5 1096.5471698113206h6v2h-6zM269.5 1096.5471698113206h6v2h-6zM277.5 1096.5471698113206h6v2h-6zM285.5 1096.5471698113206h6v2h-6zM293.5 1096.5471698113206h6v2h-6zM301.5 1096.5471698113206h6v2h-6zM309.5 1096.5471698113206h6v2h-6zM317.5 1096.5471698113206h6v2h-6zM325.5 1096.5471698113206h6v2h-6zM333.5 1096.5471698113206h6v2h-6zM341.5 1096.5471698113206h6v2h-6z"/>
+<text x="420" y="1098.5" class="t b" text-anchor="end" textLength="37.5" lengthAdjust="spacingAndGlyphs">10,1%</text>
+<text x="60" y="1115.5" class="s" text-anchor="start" textLength="349.8" lengthAdjust="spacingAndGlyphs">repositório gigante pesa menos · fonte: API do GitHub</text>
+<line x1="60" x2="420" y1="1126.5" y2="1126.5" class="corte"/>
+<text x="60" y="1146.5" class="t b" text-anchor="start" textLength="112.5" lengthAdjust="spacingAndGlyphs">NO BALCÃO AGORA</text>
+<text x="60" y="1163.5" class="t" text-anchor="start" textLength="277.5" lengthAdjust="spacingAndGlyphs">&gt; modernizando módulos Delphi legados</text>
+<text x="60" y="1180.5" class="t" text-anchor="start" textLength="300.0" lengthAdjust="spacingAndGlyphs">&gt; emissor fiscal NF-e / NFC-e em .NET 10</text>
+<text x="60" y="1197.5" class="t" text-anchor="start" textLength="225.0" lengthAdjust="spacingAndGlyphs">&gt; HUB de licenças multi-tenant</text>
+<text x="60" y="1214.5" class="t" text-anchor="start" textLength="255.0" lengthAdjust="spacingAndGlyphs">&gt; slicer em Rust pra impressora 3D</text>
+<line x1="60" x2="420" y1="1227.5" y2="1227.5" class="corte"/>
+<g class="chavinha" transform="translate(159.8,1243.5)"><circle cx="4" cy="0" r="3.6"/><path d="M7.6 0H18M14 0v3.4M17.2 0v2.6"/></g>
+<text x="240" y="1247.5" class="t b" text-anchor="middle" textLength="112.5" lengthAdjust="spacingAndGlyphs">CHAVE DE ACESSO</text>
+<text x="240" y="1264.5" class="t" text-anchor="middle" textLength="356.4" lengthAdjust="spacingAndGlyphs">3526 1100 0000 6870 0135 5500 1000 0023 0510 0073 3763</text>
+<path class="tinta" d="M60.00 1274.5h2.60v40h-2.60zM63.90 1274.5h1.30v40h-1.30zM67.80 1274.5h3.90v40h-3.90zM74.30 1274.5h1.30v40h-1.30zM79.49 1274.5h1.30v40h-1.30zM84.69 1274.5h2.60v40h-2.60zM88.59 1274.5h3.90v40h-3.90zM95.09 1274.5h1.30v40h-1.30zM98.99 1274.5h2.60v40h-2.60zM102.89 1274.5h2.60v40h-2.60zM109.39 1274.5h1.30v40h-1.30zM113.29 1274.5h1.30v40h-1.30zM117.18 1274.5h2.60v40h-2.60zM121.08 1274.5h2.60v40h-2.60zM126.28 1274.5h2.60v40h-2.60zM131.48 1274.5h2.60v40h-2.60zM135.38 1274.5h2.60v40h-2.60zM140.58 1274.5h2.60v40h-2.60zM145.78 1274.5h2.60v40h-2.60zM149.68 1274.5h2.60v40h-2.60zM154.87 1274.5h2.60v40h-2.60zM160.07 1274.5h1.30v40h-1.30zM166.57 1274.5h1.30v40h-1.30zM170.47 1274.5h2.60v40h-2.60zM174.37 1274.5h1.30v40h-1.30zM176.97 1274.5h2.60v40h-2.60zM184.77 1274.5h1.30v40h-1.30zM188.66 1274.5h2.60v40h-2.60zM193.86 1274.5h2.60v40h-2.60zM197.76 1274.5h2.60v40h-2.60zM202.96 1274.5h1.30v40h-1.30zM208.16 1274.5h1.30v40h-1.30zM213.36 1274.5h2.60v40h-2.60zM217.26 1274.5h3.90v40h-3.90zM222.45 1274.5h1.30v40h-1.30zM227.65 1274.5h2.60v40h-2.60zM231.55 1274.5h2.60v40h-2.60zM235.45 1274.5h2.60v40h-2.60zM240.65 1274.5h2.60v40h-2.60zM245.85 1274.5h2.60v40h-2.60zM251.05 1274.5h1.30v40h-1.30zM256.25 1274.5h1.30v40h-1.30zM260.14 1274.5h2.60v40h-2.60zM264.04 1274.5h2.60v40h-2.60zM269.24 1274.5h2.60v40h-2.60zM274.44 1274.5h2.60v40h-2.60zM278.34 1274.5h2.60v40h-2.60zM283.54 1274.5h2.60v40h-2.60zM288.74 1274.5h3.90v40h-3.90zM293.94 1274.5h2.60v40h-2.60zM297.83 1274.5h3.90v40h-3.90zM303.03 1274.5h1.30v40h-1.30zM308.23 1274.5h1.30v40h-1.30zM312.13 1274.5h2.60v40h-2.60zM317.33 1274.5h2.60v40h-2.60zM322.53 1274.5h1.30v40h-1.30zM327.73 1274.5h1.30v40h-1.30zM331.62 1274.5h2.60v40h-2.60zM335.52 1274.5h2.60v40h-2.60zM340.72 1274.5h2.60v40h-2.60zM345.92 1274.5h1.30v40h-1.30zM352.42 1274.5h2.60v40h-2.60zM356.32 1274.5h1.30v40h-1.30zM360.22 1274.5h1.30v40h-1.30zM365.42 1274.5h2.60v40h-2.60zM369.31 1274.5h1.30v40h-1.30zM374.51 1274.5h1.30v40h-1.30zM377.11 1274.5h1.30v40h-1.30zM381.01 1274.5h2.60v40h-2.60zM388.81 1274.5h2.60v40h-2.60zM394.01 1274.5h1.30v40h-1.30zM396.61 1274.5h3.90v40h-3.90zM403.10 1274.5h2.60v40h-2.60zM409.60 1274.5h3.90v40h-3.90zM414.80 1274.5h1.30v40h-1.30zM417.40 1274.5h2.60v40h-2.60z"/>
+<rect class="laser" x="59" y="1270.5" width="2" height="48" rx="1"/>
+<text x="240" y="1331.5" class="s" text-anchor="middle" textLength="316.8" lengthAdjust="spacingAndGlyphs">chave válida, pode conferir o dígito verificador</text>
+<text x="240" y="1352.5" class="t b" text-anchor="middle" textLength="180.0" lengthAdjust="spacingAndGlyphs">PROTOCOLO DE AUTORIZAÇÃO</text>
+<text x="240" y="1369.5" class="t" text-anchor="middle" textLength="217.5" lengthAdjust="spacingAndGlyphs">100 · AUTORIZADO O USO DO DEV</text>
+<line x1="60" x2="420" y1="1382.5" y2="1382.5" class="corte"/>
+<path class="tinta" d="M60 1396.5h21v3h-21zM87 1396.5h6v3h-6zM102 1396.5h3v3h-3zM117 1396.5h3v3h-3zM126 1396.5h21v3h-21zM60 1399.5h3v3h-3zM78 1399.5h3v3h-3zM108 1399.5h3v3h-3zM126 1399.5h3v3h-3zM144 1399.5h3v3h-3zM60 1402.5h3v3h-3zM66 1402.5h9v3h-9zM78 1402.5h3v3h-3zM87 1402.5h3v3h-3zM93 1402.5h6v3h-6zM102 1402.5h6v3h-6zM111 1402.5h6v3h-6zM120 1402.5h3v3h-3zM126 1402.5h3v3h-3zM132 1402.5h9v3h-9zM144 1402.5h3v3h-3zM60 1405.5h3v3h-3zM66 1405.5h9v3h-9zM78 1405.5h3v3h-3zM87 1405.5h3v3h-3zM96 1405.5h6v3h-6zM108 1405.5h3v3h-3zM114 1405.5h6v3h-6zM126 1405.5h3v3h-3zM132 1405.5h9v3h-9zM144 1405.5h3v3h-3zM60 1408.5h3v3h-3zM66 1408.5h9v3h-9zM78 1408.5h3v3h-3zM87 1408.5h3v3h-3zM111 1408.5h6v3h-6zM126 1408.5h3v3h-3zM132 1408.5h9v3h-9zM144 1408.5h3v3h-3zM60 1411.5h3v3h-3zM78 1411.5h3v3h-3zM84 1411.5h3v3h-3zM96 1411.5h3v3h-3zM105 1411.5h6v3h-6zM117 1411.5h3v3h-3zM126 1411.5h3v3h-3zM144 1411.5h3v3h-3zM60 1414.5h21v3h-21zM84 1414.5h3v3h-3zM90 1414.5h3v3h-3zM96 1414.5h3v3h-3zM102 1414.5h3v3h-3zM108 1414.5h3v3h-3zM114 1414.5h3v3h-3zM120 1414.5h3v3h-3zM126 1414.5h21v3h-21zM90 1417.5h12v3h-12zM105 1417.5h12v3h-12zM120 1417.5h3v3h-3zM60 1420.5h3v3h-3zM69 1420.5h3v3h-3zM75 1420.5h6v3h-6zM84 1420.5h3v3h-3zM93 1420.5h3v3h-3zM102 1420.5h3v3h-3zM108 1420.5h3v3h-3zM123 1420.5h3v3h-3zM129 1420.5h3v3h-3zM60 1423.5h3v3h-3zM72 1423.5h6v3h-6zM84 1423.5h3v3h-3zM93 1423.5h9v3h-9zM105 1423.5h6v3h-6zM120 1423.5h3v3h-3zM126 1423.5h3v3h-3zM135 1423.5h3v3h-3zM144 1423.5h3v3h-3zM63 1426.5h18v3h-18zM87 1426.5h6v3h-6zM99 1426.5h9v3h-9zM111 1426.5h3v3h-3zM117 1426.5h9v3h-9zM132 1426.5h12v3h-12zM63 1429.5h6v3h-6zM72 1429.5h3v3h-3zM81 1429.5h9v3h-9zM93 1429.5h9v3h-9zM108 1429.5h3v3h-3zM117 1429.5h6v3h-6zM132 1429.5h3v3h-3zM138 1429.5h6v3h-6zM66 1432.5h9v3h-9zM78 1432.5h3v3h-3zM84 1432.5h6v3h-6zM93 1432.5h3v3h-3zM102 1432.5h6v3h-6zM111 1432.5h3v3h-3zM123 1432.5h6v3h-6zM135 1432.5h3v3h-3zM141 1432.5h6v3h-6zM72 1435.5h6v3h-6zM81 1435.5h9v3h-9zM93 1435.5h3v3h-3zM99 1435.5h15v3h-15zM117 1435.5h9v3h-9zM63 1438.5h12v3h-12zM78 1438.5h9v3h-9zM90 1438.5h3v3h-3zM96 1438.5h9v3h-9zM114 1438.5h3v3h-3zM120 1438.5h3v3h-3zM126 1438.5h21v3h-21zM66 1441.5h9v3h-9zM84 1441.5h3v3h-3zM90 1441.5h3v3h-3zM105 1441.5h3v3h-3zM111 1441.5h3v3h-3zM120 1441.5h9v3h-9zM135 1441.5h3v3h-3zM141 1441.5h3v3h-3zM60 1444.5h6v3h-6zM69 1444.5h3v3h-3zM75 1444.5h6v3h-6zM90 1444.5h12v3h-12zM111 1444.5h3v3h-3zM120 1444.5h3v3h-3zM129 1444.5h3v3h-3zM141 1444.5h3v3h-3zM69 1447.5h9v3h-9zM81 1447.5h12v3h-12zM96 1447.5h15v3h-15zM114 1447.5h3v3h-3zM120 1447.5h12v3h-12zM135 1447.5h3v3h-3zM144 1447.5h3v3h-3zM60 1450.5h3v3h-3zM75 1450.5h9v3h-9zM90 1450.5h3v3h-3zM102 1450.5h15v3h-15zM123 1450.5h3v3h-3zM129 1450.5h6v3h-6zM141 1450.5h6v3h-6zM66 1453.5h12v3h-12zM84 1453.5h3v3h-3zM90 1453.5h3v3h-3zM102 1453.5h3v3h-3zM111 1453.5h3v3h-3zM120 1453.5h6v3h-6zM129 1453.5h6v3h-6zM141 1453.5h6v3h-6zM60 1456.5h3v3h-3zM69 1456.5h3v3h-3zM78 1456.5h3v3h-3zM84 1456.5h3v3h-3zM90 1456.5h9v3h-9zM105 1456.5h6v3h-6zM117 1456.5h18v3h-18zM138 1456.5h3v3h-3zM84 1459.5h3v3h-3zM90 1459.5h3v3h-3zM96 1459.5h3v3h-3zM102 1459.5h6v3h-6zM111 1459.5h3v3h-3zM117 1459.5h6v3h-6zM132 1459.5h3v3h-3zM138 1459.5h9v3h-9zM60 1462.5h21v3h-21zM96 1462.5h3v3h-3zM120 1462.5h3v3h-3zM126 1462.5h3v3h-3zM132 1462.5h3v3h-3zM141 1462.5h3v3h-3zM60 1465.5h3v3h-3zM78 1465.5h3v3h-3zM84 1465.5h6v3h-6zM93 1465.5h6v3h-6zM102 1465.5h3v3h-3zM108 1465.5h3v3h-3zM114 1465.5h3v3h-3zM120 1465.5h3v3h-3zM132 1465.5h9v3h-9zM144 1465.5h3v3h-3zM60 1468.5h3v3h-3zM66 1468.5h9v3h-9zM78 1468.5h3v3h-3zM87 1468.5h12v3h-12zM105 1468.5h9v3h-9zM120 1468.5h15v3h-15zM141 1468.5h3v3h-3zM60 1471.5h3v3h-3zM66 1471.5h9v3h-9zM78 1471.5h3v3h-3zM84 1471.5h6v3h-6zM93 1471.5h6v3h-6zM117 1471.5h6v3h-6zM126 1471.5h15v3h-15zM144 1471.5h3v3h-3zM60 1474.5h3v3h-3zM66 1474.5h9v3h-9zM78 1474.5h3v3h-3zM90 1474.5h6v3h-6zM114 1474.5h9v3h-9zM132 1474.5h9v3h-9zM144 1474.5h3v3h-3zM60 1477.5h3v3h-3zM78 1477.5h3v3h-3zM87 1477.5h3v3h-3zM105 1477.5h3v3h-3zM111 1477.5h15v3h-15zM132 1477.5h3v3h-3zM141 1477.5h3v3h-3zM60 1480.5h21v3h-21zM84 1480.5h3v3h-3zM90 1480.5h6v3h-6zM102 1480.5h6v3h-6zM111 1480.5h3v3h-3zM120 1480.5h18v3h-18zM141 1480.5h3v3h-3z"/>
+<text x="165" y="1426.0" class="t b" text-anchor="start" textLength="165.0" lengthAdjust="spacingAndGlyphs">CONSULTE PELA CHAVE EM</text>
+<text x="165" y="1444.0" class="t" text-anchor="start" textLength="172.5" lengthAdjust="spacingAndGlyphs">github.com/pedrinbrekin</text>
+<text x="165" y="1462.0" class="s" text-anchor="start" textLength="198.0" lengthAdjust="spacingAndGlyphs">ou aponte a câmera pro QR code</text>
+<line x1="60" x2="420" y1="1501.5" y2="1501.5" class="corte"/>
+<rect x="60" y="1507.5" width="360" height="44" rx="3" class="placa-aviso"/>
+<text x="240" y="1524.5" class="t b" text-anchor="middle" textLength="127.5" lengthAdjust="spacingAndGlyphs">CONFIRA SEU TROCO</text>
+<text x="240" y="1541.5" class="s" text-anchor="middle" textLength="191.4" lengthAdjust="spacingAndGlyphs">e o seu WHERE antes do UPDATE</text>
+<text x="240" y="1574.5" class="t b" text-anchor="middle" textLength="150.0" lengthAdjust="spacingAndGlyphs">OBRIGADO PELA VISITA</text>
+<text x="240" y="1591.5" class="t" text-anchor="middle" textLength="112.5" lengthAdjust="spacingAndGlyphs">VOLTE SEMPRE :)</text>
+<g transform="translate(262 688) rotate(-8)"><g class="carimbo"><rect x="-63" y="-24" width="126" height="48" rx="6" fill="none" stroke-width="2.8"/><rect x="-58" y="-19" width="116" height="38" rx="3.5" fill="none" stroke-width="1"/><text y="2" text-anchor="middle" class="c1" textLength="102" lengthAdjust="spacingAndGlyphs">AUTORIZADO</text><text y="13" text-anchor="middle" class="c2" textLength="92" lengthAdjust="spacingAndGlyphs">cStat 100 · uso do dev</text></g></g>
+</g></g>
+<rect x="40" y="73" width="400" height="16" fill="url(#boca)"/>
+</svg>

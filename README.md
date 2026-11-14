@@ -1,0 +1,53 @@
+<p align="center">
+  <a href="https://github.com/pedrinbrekin?tab=repositories">
+    <img src="assets/cupom.svg" width="480" alt="Cupom do pedro@breke saindo de uma impressora térmica: desenvolvedor de sistemas em Monte Alto, SP. A versão em texto está logo abaixo.">
+  </a>
+</p>
+
+<p align="center">
+  <img src="assets/lojinha.svg" width="840" alt="A lojinha do pedro@breke, de noite: toldo listrado, vitrine com um monitor e uma impressora térmica, o dono em miniatura no banco da calçada com o notebook e um filhote, oito gatos espalhados, a lousa com o aviso do dia e o caminhão do deploy passando na rua.">
+</p>
+
+<p align="center">
+  <sub>Tem oito gatos na loja. Achou todos?</sub>
+  <br>
+  <sub>Reimpresso todo dia por GitHub Actions, com os números do dia e uma chave de acesso nova. SVG puro, sem serviço de terceiro: o QR code abre este perfil e o dígito verificador fecha em módulo 11.</sub>
+</p>
+
+<details>
+<summary>Ler o cupom em texto</summary>
+
+<br>
+
+<!-- cupom:inicio -->
+
+**pedro@breke** · desenvolvedor de sistemas · Monte Alto, SP · cupom nº 2305, emitido em 14/11/2026
+
+| # | Com o que trabalho | Para quê | Cafés |
+|---|---|---|---:|
+| 001 | Delphi 10 Seattle + Firebird 5 | ERP desktop que roda na nuvem | 12,00 |
+| 002 | C# .NET 10 + Postgres | fiscal NF-e/NFC-e, APIs e HUB de licenças | 9,50 |
+| 003 | React + TypeScript | front web e desktop (Electron e Tauri) | 6,00 |
+| 004 | Rust + Tauri | slicer próprio pra impressora 3D | 7,25 |
+| 005 | Python | automação, bots e ferramentas | 4,00 |
+| 006 | PowerShell + Inno Setup | deploy, túneis e instaladores | 3,25 |
+| 007 | Segurança Ofensiva | pentest e revisão de código, em laboratório | 5,00 |
+
+Desconto fidelidade (6 anos de GitHub): -6,00. Total: 41,00 cafés. Pagamento em pull request, troco de 0 bugs (assim espero).
+
+**Movimento do caixa, últimos 12 meses**
+
+- 10.416 contribuições em 139 dias com movimento
+- melhor dia: 454 contribuições em 05/11/2026
+- sequência atual de 6 dias, maior sequência de 13 dias
+- dia mais forte da semana: sexta
+- 32 repositórios, 3 públicos
+- composição aproximada do código (repositório gigante pesa menos): TypeScript 33,6%, Pascal 26,0%, C# 19,7%, Python 5,6%, JavaScript 5,0%, Outras 10,1%
+
+**No balcão agora:** modernizando módulos Delphi legados; emissor fiscal NF-e / NFC-e em .NET 10; HUB de licenças multi-tenant; slicer em Rust pra impressora 3D.
+
+Aviso do dia: Confira seu troco (e o seu WHERE antes do UPDATE).
+
+<!-- cupom:fim -->
+
+</details>

@@ -1,0 +1,59 @@
+name: Reimprimir cupom
+
+# Todo dia de manha (06:17 em Brasilia) e sempre que alguem apertar o botao.
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reimprimir
+  cancel-in-progress: true
+
+jobs:
+  reimprimir:
+    runs-on: ubuntu-latest
+    # METRICAS_TOKEN e um token so de leitura que enxerga os repositorios
+    # privados. Sem ele o cupom sairia quase vazio, entao a via atual fica.
+    env:
+      METRICAS_TOKEN: ${{ secrets.METRICAS_TOKEN }}
+    steps:
+      - name: Sem token, fica a via atual
+        if: env.METRICAS_TOKEN == ''
+        run: echo "::notice::Segredo METRICAS_TOKEN nao configurado. O cupom nao foi reimpresso."
+
+      - uses: actions/checkout@v4
+        if: env.METRICAS_TOKEN != ''
+
+      - uses: actions/setup-python@v5
+        if: env.METRICAS_TOKEN != ''
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: tools/requirements.txt
+
+      - name: Instalar dependencias
+        if: env.METRICAS_TOKEN != ''
+        run: pip install -r tools/requirements.txt
+
+      - name: Imprimir
+        if: env.METRICAS_TOKEN != ''
+        env:
+          GH_TOKEN: ${{ secrets.METRICAS_TOKEN }}
+        run: python tools/gerar_cupom.py
+
+      - name: Guardar a via
+        if: env.METRICAS_TOKEN != ''
+        run: |
+          if git diff --quiet; then
+            echo "nada mudou"
+            exit 0
+          fi
+          git add assets README.md
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "Reimprime o cupom do dia"
+          git push
