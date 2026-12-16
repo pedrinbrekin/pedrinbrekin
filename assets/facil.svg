@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 486" width="840" height="486" role="img" aria-labelledby="ft fd">
 <title id="ft">Na Fácil Informática: o que eu faço lá</title>
-<desc id="fd">Painel noturno com cinco bancadas. Delphi para .NET 10: bits passando de uma caixa Delphi para uma caixa .NET 10. Fiscal: uma DANFE com código de barras e o carimbo autorizada. HUB de licenças: um hub central acendendo os sistemas em volta. Deploy: um instalador enchendo a barra e entregando a versão nova a três computadores. Contexto para agentes de IA: o código legado vira um grafo de sistemas, módulos, units e tabelas; um agente pergunta pelo MCP o que quebra se mudar um módulo e o caminho no grafo acende com a resposta.</desc>
+<desc id="fd">Painel noturno com cinco bancadas. Delphi para .NET 10: bits passando de uma caixa Delphi para uma caixa .NET 10. Fiscal: uma DANFE com código de barras e o carimbo autorizada. HUB de licenças: um hub central acendendo os sistemas em volta. Deploy: um instalador enchendo a barra e entregando a versão nova a três computadores. Contexto para agentes de IA, no Facil-Grafo: o código legado vira um grafo de sistemas, módulos, units e tabelas; um agente pergunta pelo MCP o que quebra se mudar um módulo e o caminho no grafo acende com a resposta.</desc>
 <defs>
 <linearGradient id="fceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070A1F"/><stop offset=".85" stop-color="#151C4D"/></linearGradient>
 <linearGradient id="fcard" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101544"/><stop offset="1" stop-color="#0B0F30"/></linearGradient>
@@ -168,7 +168,7 @@ text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <text class="txt" x="56" y="396">antes de abrir arquivos</text>
 <text class="txt" x="56" y="416">aprendizados ficam salvos e</text>
 <text class="txt" x="56" y="431">o mapa se refaz todo dia</text>
-<text class="tag" x="56" y="452">GRAFO · MCP · CLAUDE CODE · OBSIDIAN</text>
+<text class="tag" x="56" y="452">FACIL-GRAFO · MCP · CLAUDE CODE</text>
 <g stroke="#3A4590" stroke-width="1.2">
 <line x1="442" y1="392" x2="420" y2="344"/>
 <line x1="442" y1="392" x2="518" y2="436"/>
