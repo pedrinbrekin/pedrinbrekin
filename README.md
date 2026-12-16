@@ -14,14 +14,25 @@
   <sub>Reimpresso todo dia por GitHub Actions, com os números do dia e uma chave de acesso nova. SVG puro, sem serviço de terceiro: o QR code abre este perfil e o dígito verificador fecha em módulo 11.</sub>
 </p>
 
-## Na Fácil Informática
+<p align="center">
+  <a href="https://github.com/Facil-Informatica">
+    <img src="assets/facil.svg" width="840" alt="Na Fácil Informática, o que eu faço lá: migração do Delphi para .NET 10, emissor fiscal de NF-e e NFC-e, HUB de licenças multi-tenant e deploy com instaladores. A versão em texto está logo abaixo.">
+  </a>
+</p>
+
+<details>
+<summary>Ler a Fácil em texto</summary>
+
+<br>
 
 Trabalho com suporte e desenvolvimento na [Fácil Informática](https://github.com/Facil-Informatica), em Monte Alto. O código de lá é privado, mas é onde passo a maior parte do dia:
 
-- **Do Delphi pro .NET 10:** modernizo módulos do ERP desktop (Delphi 10 Seattle + Firebird 5) e levo para C# com Postgres, sem parar quem usa.
+- **Delphi → .NET 10:** modernizo módulos do ERP desktop (Delphi 10 Seattle + Firebird 5) e levo para C# com Postgres, sem parar quem usa.
 - **Fiscal:** emissor de NF-e e NFC-e em .NET 10.
 - **HUB de licenças:** API multi-tenant em .NET 10 que cuida das licenças dos sistemas.
-- **Deploy e instaladores:** PowerShell, Inno Setup e GitHub Actions para levar versão nova até o cliente.
+- **Deploy:** PowerShell, Inno Setup e GitHub Actions para levar versão nova até o cliente.
+
+</details>
 
 <details>
 <summary>Ler o cupom em texto</summary>
