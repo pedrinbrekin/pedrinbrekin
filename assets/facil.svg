@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 486" width="840" height="486" role="img" aria-labelledby="ft fd">
+<title id="ft">Na Fácil Informática: o que eu faço lá</title>
+<desc id="fd">Painel noturno com cinco bancadas. Delphi para .NET 10: bits passando de uma caixa Delphi para uma caixa .NET 10. Fiscal: uma DANFE com código de barras e o carimbo autorizada. HUB de licenças: um hub central acendendo os sistemas em volta. Deploy: um instalador enchendo a barra e entregando a versão nova a três computadores. Contexto para agentes de IA, no Facil-Grafo: o código legado vira um grafo de sistemas, módulos, units e tabelas; um agente pergunta pelo MCP o que quebra se mudar um módulo e o caminho no grafo acende com a resposta.</desc>
+<defs>
+<linearGradient id="fceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070A1F"/><stop offset=".85" stop-color="#151C4D"/></linearGradient>
+<linearGradient id="fcard" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101544"/><stop offset="1" stop-color="#0B0F30"/></linearGradient>
+<radialGradient id="fhalo"><stop offset="0" stop-color="#FFB547" stop-opacity=".45"/><stop offset="1" stop-color="#FFB547" stop-opacity="0"/></radialGradient>
+<clipPath id="fmoldura"><rect width="840" height="486" rx="16"/></clipPath>
+</defs>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono","Courier New",monospace}
+.tit{font-size:20px;font-weight:700;fill:#FFB547;letter-spacing:2px}
+.sub{font-size:11px;fill:#8B93C9}
+.rot{font-size:13px;font-weight:700;fill:#E9ECFF}
+.txt{font-size:10.5px;fill:#8B93C9}
+.tag{font-size:9px;fill:#FFB547;letter-spacing:1px}
+.mini{font-size:9px;fill:#E9ECFF}
+.card{fill:url(#fcard);stroke:#3A4590;stroke-width:1.2}
+.neon{animation:falha 7s linear infinite}
+.estrela{animation:cintila 3.4s ease-in-out infinite}
+.bit{animation:viaja 2.4s linear infinite}
+.barra{transform-box:fill-box;transform-origin:left center;animation:enche 3.6s ease-in-out infinite}
+.carimbo{transform-box:fill-box;transform-origin:center;animation:carimba 4.8s ease-out infinite}
+.no{animation:acende 3s ease-in-out infinite}
+.raio{animation:acende 3s ease-in-out infinite}
+.pulso{transform-box:fill-box;transform-origin:center;animation:pulsa 2.4s ease-in-out infinite}
+.tela{animation:recebe 3.6s steps(1) infinite}
+.vivo{animation:cintila 1.6s ease-in-out infinite}
+.trilha{animation:trilha 4.8s ease-in-out infinite}
+.alvo{animation:alvo 4.8s ease-in-out infinite}
+.resp{animation:resp 4.8s steps(1) infinite}
+.cursor{animation:cintila 1s steps(1) infinite}
+@keyframes trilha{0%,20%{stroke:#3A4590;stroke-width:1.2}30%,85%{stroke:#FFB547;stroke-width:2}95%,100%{stroke:#3A4590;stroke-width:1.2}}
+@keyframes alvo{0%,20%{fill:#4F8CFF}30%,85%{fill:#FFB547}95%,100%{fill:#4F8CFF}}
+@keyframes resp{0%,54%{opacity:0}55%,92%{opacity:1}93%,100%{opacity:0}}
+@keyframes falha{0%,91%,95%,100%{opacity:1}92%,94%{opacity:.35}}
+@keyframes cintila{0%,100%{opacity:1}50%{opacity:.3}}
+@keyframes viaja{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(30px);opacity:0}}
+@keyframes enche{0%{transform:scaleX(.04)}70%,100%{transform:scaleX(1)}}
+@keyframes carimba{0%,30%{opacity:0;transform:rotate(-14deg) scale(1.6)}38%{opacity:1;transform:rotate(-14deg) scale(1)}90%{opacity:1;transform:rotate(-14deg) scale(1)}100%{opacity:0;transform:rotate(-14deg) scale(1)}}
+@keyframes acende{0%,100%{opacity:.35}40%,60%{opacity:1}}
+@keyframes pulsa{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+@keyframes recebe{0%,69%{fill:#1B2356}70%,100%{fill:#4F8CFF}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#fmoldura)">
+<rect width="840" height="486" fill="url(#fceu)"/>
+<g fill="#E9ECFF">
+<circle class="estrela" cx="512" cy="22" r="1.2"/>
+<circle class="estrela" cx="568" cy="48" r="1" style="animation-delay:1.1s"/>
+<circle class="estrela" cx="455" cy="40" r=".9" style="animation-delay:2s"/>
+<circle class="estrela" cx="392" cy="18" r="1.1" style="animation-delay:.6s"/>
+<circle class="estrela" cx="600" cy="20" r=".8" style="animation-delay:2.6s"/>
+</g>
+
+<!-- cabeçalho -->
+<text class="tit neon" x="40" y="46">NA FÁCIL INFORMÁTICA</text>
+<text class="sub" x="40" y="68">onde passo a maior parte do dia · código privado, aqui vai o que eu faço lá</text>
+<g transform="translate(652 30)">
+<rect width="148" height="24" rx="12" fill="#0B0F30" stroke="#3A4590"/>
+<circle class="vivo" cx="16" cy="12" r="4" fill="#5BD69A"/>
+<text class="mini" x="28" y="15.5">EXPEDIENTE ABERTO</text>
+</g>
+
+<!-- 1. Delphi -> .NET 10 -->
+<rect class="card" x="40" y="88" width="180" height="214" rx="12"/>
+<g>
+<rect x="58" y="118" width="58" height="40" rx="6" fill="#1B2356" stroke="#8B93C9"/>
+<text class="mini" x="87" y="142" text-anchor="middle">Delphi</text>
+<rect x="144" y="118" width="58" height="40" rx="6" fill="#1B2356" stroke="#4F8CFF"/>
+<text class="mini" x="173" y="142" text-anchor="middle">.NET 10</text>
+<path d="M116 138H144" stroke="#3A4590" stroke-dasharray="2 3"/>
+<circle class="bit" cx="116" cy="138" r="2.6" fill="#FFB547"/>
+<circle class="bit" cx="116" cy="138" r="2.6" fill="#FFB547" style="animation-delay:.8s"/>
+<circle class="bit" cx="116" cy="138" r="2.6" fill="#FFB547" style="animation-delay:1.6s"/>
+<text class="txt" x="58" y="184">módulos migrados</text>
+<rect x="58" y="192" width="144" height="6" rx="3" fill="#0D1230"/>
+<rect class="barra" x="58" y="192" width="144" height="6" rx="3" fill="#4F8CFF"/>
+</g>
+<text class="rot" x="56" y="234">Delphi → .NET 10</text>
+<text class="txt" x="56" y="254">ERP desktop em Delphi</text>
+<text class="txt" x="56" y="269">indo para C# + Postgres</text>
+<text class="tag" x="56" y="290">DELPHI · FIREBIRD · C#</text>
+
+<!-- 2. Fiscal -->
+<rect class="card" x="232" y="88" width="180" height="214" rx="12"/>
+<g>
+<rect x="282" y="106" width="80" height="102" rx="3" fill="#F3F2EC"/>
+<text x="322" y="120" text-anchor="middle" style="font-size:8px;font-weight:700;fill:#1F2233">DANFE</text>
+<g fill="#C9CCE0">
+<rect x="290" y="128" width="64" height="3" rx="1.5"/>
+<rect x="290" y="136" width="48" height="3" rx="1.5"/>
+<rect x="290" y="144" width="56" height="3" rx="1.5"/>
+<rect x="290" y="152" width="40" height="3" rx="1.5"/>
+<rect x="290" y="160" width="60" height="3" rx="1.5"/>
+</g>
+<g fill="#1F2233">
+<rect x="290" y="176" width="2" height="22"/><rect x="294" y="176" width="1" height="22"/><rect x="297" y="176" width="3" height="22"/><rect x="302" y="176" width="1" height="22"/><rect x="305" y="176" width="2" height="22"/><rect x="309" y="176" width="1" height="22"/><rect x="312" y="176" width="3" height="22"/><rect x="317" y="176" width="1" height="22"/><rect x="320" y="176" width="2" height="22"/><rect x="324" y="176" width="1" height="22"/><rect x="327" y="176" width="3" height="22"/><rect x="332" y="176" width="2" height="22"/><rect x="336" y="176" width="1" height="22"/><rect x="339" y="176" width="3" height="22"/><rect x="344" y="176" width="1" height="22"/><rect x="347" y="176" width="2" height="22"/><rect x="351" y="176" width="3" height="22"/>
+</g>
+<g class="carimbo">
+<rect x="292" y="140" width="62" height="18" rx="3" fill="none" stroke="#2FA36B" stroke-width="2"/>
+<text x="323" y="153" text-anchor="middle" style="font-size:8.5px;font-weight:700;fill:#2FA36B">AUTORIZADA</text>
+</g>
+</g>
+<text class="rot" x="248" y="234">Fiscal</text>
+<text class="txt" x="248" y="254">emissor de NF-e e</text>
+<text class="txt" x="248" y="269">NFC-e em .NET 10</text>
+<text class="tag" x="248" y="290">NF-E · NFC-E · SEFAZ</text>
+
+<!-- 3. HUB de licenças -->
+<rect class="card" x="424" y="88" width="180" height="214" rx="12"/>
+<g>
+<circle cx="514" cy="158" r="40" fill="url(#fhalo)"/>
+<g stroke="#3A4590" stroke-width="1.2">
+<line class="raio" x1="514" y1="158" x2="514" y2="110"/>
+<line class="raio" x1="514" y1="158" x2="556" y2="134" style="animation-delay:.5s"/>
+<line class="raio" x1="514" y1="158" x2="556" y2="182" style="animation-delay:1s"/>
+<line class="raio" x1="514" y1="158" x2="514" y2="206" style="animation-delay:1.5s"/>
+<line class="raio" x1="514" y1="158" x2="472" y2="182" style="animation-delay:2s"/>
+<line class="raio" x1="514" y1="158" x2="472" y2="134" style="animation-delay:2.5s"/>
+</g>
+<g fill="#4F8CFF">
+<circle class="no" cx="514" cy="110" r="6"/>
+<circle class="no" cx="556" cy="134" r="6" style="animation-delay:.5s"/>
+<circle class="no" cx="556" cy="182" r="6" style="animation-delay:1s"/>
+<circle class="no" cx="514" cy="206" r="6" style="animation-delay:1.5s"/>
+<circle class="no" cx="472" cy="182" r="6" style="animation-delay:2s"/>
+<circle class="no" cx="472" cy="134" r="6" style="animation-delay:2.5s"/>
+</g>
+<circle class="pulso" cx="514" cy="158" r="17" fill="#FFB547"/>
+<text x="514" y="161.5" text-anchor="middle" style="font-size:9px;font-weight:700;fill:#0B0F30">HUB</text>
+</g>
+<text class="rot" x="440" y="234">HUB de licenças</text>
+<text class="txt" x="440" y="254">API multi-tenant que</text>
+<text class="txt" x="440" y="269">cuida das licenças</text>
+<text class="tag" x="440" y="290">.NET 10 · POSTGRES</text>
+
+<!-- 4. Deploy -->
+<rect class="card" x="616" y="88" width="180" height="214" rx="12"/>
+<g>
+<rect x="646" y="108" width="120" height="70" rx="6" fill="#1B2356" stroke="#8B93C9"/>
+<path d="M646 114a6 6 0 0 1 6-6h108a6 6 0 0 1 6 6v8H646z" fill="#3A4590"/>
+<circle cx="655" cy="115" r="2" fill="#FF8A7A"/><circle cx="662" cy="115" r="2" fill="#FFB547"/><circle cx="669" cy="115" r="2" fill="#5BD69A"/>
+<text class="mini" x="656" y="142">setup.exe</text>
+<rect x="656" y="152" width="100" height="8" rx="4" fill="#0D1230"/>
+<rect class="barra" x="656" y="152" width="100" height="8" rx="4" fill="#FFB547"/>
+<text x="656" y="172" style="font-size:8px;fill:#8B93C9">instalando versão nova</text>
+<g stroke="#3A4590" stroke-dasharray="2 3" fill="none">
+<path d="M706 178V188M706 188H664V194M706 188V194M706 188H748V194"/>
+</g>
+<g>
+<rect class="tela" x="654" y="194" width="20" height="13" rx="2" fill="#1B2356" stroke="#8B93C9"/>
+<rect class="tela" x="696" y="194" width="20" height="13" rx="2" fill="#1B2356" stroke="#8B93C9"/>
+<rect class="tela" x="738" y="194" width="20" height="13" rx="2" fill="#1B2356" stroke="#8B93C9"/>
+<g fill="#8B93C9"><rect x="661" y="207" width="6" height="3"/><rect x="703" y="207" width="6" height="3"/><rect x="745" y="207" width="6" height="3"/></g>
+</g>
+</g>
+<text class="rot" x="632" y="234">Deploy</text>
+<text class="txt" x="632" y="254">PowerShell, Inno Setup</text>
+<text class="txt" x="632" y="269">e Actions até o cliente</text>
+<text class="tag" x="632" y="290">INSTALADOR · CI/CD</text>
+
+<!-- 5. Contexto para agentes de IA -->
+<rect class="card" x="40" y="314" width="756" height="152" rx="12"/>
+<text class="rot" x="56" y="344">Contexto pra agentes de IA</text>
+<text class="txt" x="56" y="366">o código legado vira um grafo</text>
+<text class="txt" x="56" y="381">e o agente consulta por MCP</text>
+<text class="txt" x="56" y="396">antes de abrir arquivos</text>
+<text class="txt" x="56" y="416">aprendizados ficam salvos e</text>
+<text class="txt" x="56" y="431">o mapa se refaz todo dia</text>
+<text class="tag" x="56" y="452">FACIL-GRAFO · MCP · CLAUDE CODE</text>
+<g stroke="#3A4590" stroke-width="1.2">
+<line x1="442" y1="392" x2="420" y2="344"/>
+<line x1="442" y1="392" x2="518" y2="436"/>
+<line x1="350" y1="352" x2="420" y2="344"/>
+<line x1="514" y1="350" x2="420" y2="344"/>
+<line x1="350" y1="432" x2="402" y2="450"/>
+<line class="trilha" x1="442" y1="392" x2="350" y2="352"/>
+<line class="trilha" x1="442" y1="392" x2="350" y2="432" style="animation-delay:.25s"/>
+<line class="trilha" x1="442" y1="392" x2="514" y2="350" style="animation-delay:.5s"/>
+</g>
+<g fill="#4F8CFF">
+<circle class="alvo" cx="350" cy="352" r="7"/>
+<circle class="alvo" cx="350" cy="432" r="7" style="animation-delay:.25s"/>
+<circle class="alvo" cx="514" cy="350" r="6" style="animation-delay:.5s"/>
+<circle cx="420" cy="344" r="5" fill="#8B93C9"/>
+<circle cx="518" cy="436" r="5" fill="#8B93C9"/>
+<circle cx="402" cy="450" r="5" fill="#8B93C9"/>
+</g>
+<circle class="pulso" cx="442" cy="392" r="12" fill="#FFB547"/>
+<g style="font-size:8px;fill:#8B93C9">
+<text x="350" y="338" text-anchor="middle">sistema</text>
+<text x="324" y="436" text-anchor="end">sistema</text>
+<text x="420" y="330" text-anchor="middle">tabela</text>
+<text x="514" y="336" text-anchor="middle">unit</text>
+<text x="532" y="439">tabela</text>
+<text x="442" y="416" text-anchor="middle" style="fill:#FFB547">módulo</text>
+</g>
+<path d="M456 392H612" stroke="#3A4590" stroke-dasharray="2 3"/>
+<rect x="566" y="381" width="40" height="22" rx="11" fill="#0B0F30" stroke="#FFB547"/>
+<text class="mini" x="586" y="395.5" text-anchor="middle">MCP</text>
+<circle class="bit" cx="612" cy="392" r="2.4" fill="#FFB547" style="animation-duration:1.6s"/>
+<g>
+<rect x="616" y="334" width="164" height="116" rx="6" fill="#1B2356" stroke="#8B93C9"/>
+<path d="M616 340a6 6 0 0 1 6-6h152a6 6 0 0 1 6 6v8H616z" fill="#3A4590"/>
+<circle cx="625" cy="341" r="2" fill="#FF8A7A"/><circle cx="632" cy="341" r="2" fill="#FFB547"/><circle cx="639" cy="341" r="2" fill="#5BD69A"/>
+<text class="mini" x="652" y="344.5" style="fill:#8B93C9">agente</text>
+<text class="mini" x="626" y="366">&gt; o que quebra se eu</text>
+<text class="mini" x="626" y="379">  mudar este módulo?</text>
+<rect class="cursor" x="736" y="371" width="5" height="9" fill="#E9ECFF"/>
+<g class="resp">
+<rect x="626" y="392" width="120" height="4" rx="2" fill="#8B93C9"/>
+<rect x="626" y="401" width="96" height="4" rx="2" fill="#8B93C9"/>
+<rect x="626" y="410" width="108" height="4" rx="2" fill="#8B93C9"/>
+<text x="626" y="434" style="font-size:8.5px;font-weight:700;fill:#5BD69A">✓ caminho no grafo</text>
+</g>
+</g>
+</g>
+</svg>
