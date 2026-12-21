@@ -42,7 +42,7 @@ Trabalho com suporte e desenvolvimento na [Fácil Informática](https://github.c
 
 <!-- cupom:inicio -->
 
-**pedro@breke** · desenvolvedor de sistemas · Monte Alto, SP · cupom nº 2305, emitido em 14/11/2026
+**pedro@breke** · desenvolvedor de sistemas · Monte Alto, SP · cupom nº 2342, emitido em 21/12/2026
 
 | # | Com o que trabalho | Para quê | Cafés |
 |---|---|---|---:|
@@ -67,7 +67,7 @@ Desconto fidelidade (6 anos de GitHub): -6,00. Total: 41,00 cafés. Pagamento em
 
 **No balcão agora:** modernizando módulos Delphi legados; emissor fiscal NF-e / NFC-e em .NET 10; HUB de licenças multi-tenant; slicer em Rust pra impressora 3D.
 
-Aviso do dia: Confira seu troco (e o seu WHERE antes do UPDATE).
+Aviso do dia: Trocas somente com git revert (e com o cupom em mãos).
 
 <!-- cupom:fim -->
 

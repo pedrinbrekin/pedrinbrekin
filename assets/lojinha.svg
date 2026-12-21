@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 380" width="840" height="380" role="img" aria-labelledby="lt ld">
 <title id="lt">A lojinha do pedro@breke, de noite</title>
-<desc id="ld">Fachada de uma loja com toldo listrado e letreiro pedro@breke. Na vitrine, um monitor com código, uma caneca de café e uma impressora térmica imprimindo. Painel com a senha 2305. No banco da calçada, o dono em miniatura, de moletom e fone, com o notebook no colo e um filhote do lado. Oito gatos espalhados pela cena, um poste com mosquitos em volta, a lousa com o aviso do dia (confira seu troco) e o caminhão do deploy passando na rua.</desc>
+<desc id="ld">Fachada de uma loja com toldo listrado e letreiro pedro@breke. Na vitrine, um monitor com código, uma caneca de café e uma impressora térmica imprimindo. Painel com a senha 2342. No banco da calçada, o dono em miniatura, de moletom e fone, com o notebook no colo e um filhote do lado. Oito gatos espalhados pela cena, um poste com mosquitos em volta, a lousa com o aviso do dia (trocas somente com git revert) e o caminhão do deploy passando na rua.</desc>
 <defs>
 <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070A1F"/><stop offset=".85" stop-color="#151C4D"/></linearGradient>
 <linearGradient id="aceso" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE2A6"/><stop offset="1" stop-color="#F4B45A"/></linearGradient>
@@ -243,7 +243,7 @@ text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <rect x="440" y="314" width="80" height="5" fill="#3A4590"/>
 <rect x="530" y="214" width="66" height="31" rx="3" fill="#05081A" stroke="#2A3373"/>
 <text x="563" y="223.5" font-size="6.5" font-weight="400" fill="#8B93C9" text-anchor="middle" textLength="23.0" lengthAdjust="spacingAndGlyphs">SENHA</text>
-<text x="563" y="239" class="painel" font-size="13.5" font-weight="700" fill="#FF5A4E" text-anchor="middle" textLength="34.4" lengthAdjust="spacingAndGlyphs">2305</text>
+<text x="563" y="239" class="painel" font-size="13.5" font-weight="700" fill="#FF5A4E" text-anchor="middle" textLength="34.4" lengthAdjust="spacingAndGlyphs">2342</text>
 <rect x="530" y="254" width="66" height="26" rx="2" fill="#F3F2EC"/>
 <text x="563" y="264.5" font-size="6.5" font-weight="700" fill="#1F2233" text-anchor="middle" textLength="39.6" lengthAdjust="spacingAndGlyphs">ACEITAMOS</text>
 <text x="563" y="274" font-size="6.5" font-weight="400" fill="#1F2233" text-anchor="middle" textLength="52.8" lengthAdjust="spacingAndGlyphs">PULL REQUEST</text>
@@ -259,8 +259,8 @@ text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <polygon points="647,257 705,257 710,319 642,319" fill="#0A0E28"/>
 <text x="676" y="268" font-size="8" font-weight="700" fill="#FFB547" text-anchor="middle" textLength="21.6" lengthAdjust="spacingAndGlyphs">HOJE</text>
 <path d="M662 271.5H690" stroke="#FFB547" stroke-linecap="round" opacity=".8"/>
-<text x="676" y="292.0" font-size="7" font-weight="400" fill="#F3F2EC" text-anchor="middle" textLength="47.3" lengthAdjust="spacingAndGlyphs">CONFIRA SEU</text>
-<text x="676" y="301.5" font-size="7" font-weight="400" fill="#F3F2EC" text-anchor="middle" textLength="21.5" lengthAdjust="spacingAndGlyphs">TROCO</text>
+<text x="676" y="292.0" font-size="7" font-weight="400" fill="#F3F2EC" text-anchor="middle" textLength="60.2" lengthAdjust="spacingAndGlyphs">TROCAS SOMENTE</text>
+<text x="676" y="301.5" font-size="7" font-weight="400" fill="#F3F2EC" text-anchor="middle" textLength="60.2" lengthAdjust="spacingAndGlyphs">COM GIT REVERT</text>
 <g transform="translate(204 319) scale(-0.95 0.95)"><path class="rabo-c" style="animation-delay:-0.4s" d="M7 -3q13 0 12 -11" fill="none" stroke="#C9CCE0" stroke-width="3.2" stroke-linecap="round"/><ellipse cx="0" cy="-12" rx="9" ry="12" fill="#C9CCE0"/><g class="espia"><circle cx="0" cy="-29" r="7.5" fill="#C9CCE0"/><polygon points="-6.6,-32 -5.4,-40.5 0,-34.5" fill="#C9CCE0"/><polygon points="6.6,-32 5.4,-40.5 0,-34.5" fill="#C9CCE0"/><g class="olho" style="animation-delay:-0.8s" fill="#1F2233"><circle cx="-2.7" cy="-29.4" r="1.1"/><circle cx="2.7" cy="-29.4" r="1.1"/></g></g></g>
 <g transform="translate(622 319) scale(-0.9 0.9)"><path class="rabo-c" style="animation-delay:-1.3s" d="M7 -3q13 0 12 -11" fill="none" stroke="#F3F2EC" stroke-width="3.2" stroke-linecap="round"/><ellipse cx="0" cy="-12" rx="9" ry="12" fill="#F3F2EC"/><g><circle cx="0" cy="-29" r="7.5" fill="#F3F2EC"/><polygon points="-6.6,-32 -5.4,-40.5 0,-34.5" fill="#F3F2EC"/><polygon points="6.6,-32 5.4,-40.5 0,-34.5" fill="#F3F2EC"/><g class="olho" style="animation-delay:-2.6s" fill="#1F2233"><circle cx="-2.7" cy="-29.4" r="1.1"/><circle cx="2.7" cy="-29.4" r="1.1"/></g></g></g>
 <g transform="translate(806 198.5) scale(0.42 0.42)"><path class="rabo-p" style="animation-delay:-2.1s" d="M7 -4q11 3 9 18" fill="none" stroke="#0B0F30" stroke-width="3.2" stroke-linecap="round"/><ellipse cx="0" cy="-12" rx="9" ry="12" fill="#0B0F30"/><g><circle cx="0" cy="-29" r="7.5" fill="#0B0F30"/><polygon points="-6.6,-32 -5.4,-40.5 0,-34.5" fill="#0B0F30"/><polygon points="6.6,-32 5.4,-40.5 0,-34.5" fill="#0B0F30"/><g class="olho" style="animation-delay:-4.2s" fill="#FFB547"><circle cx="-2.7" cy="-29.4" r="1.9"/><circle cx="2.7" cy="-29.4" r="1.9"/></g></g></g>
